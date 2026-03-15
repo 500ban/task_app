@@ -1,0 +1,352 @@
+/* stylelint-disable */
+/*!
+ * YUI 3.5.0 - reset.css (http://developer.yahoo.com/yui/3/cssreset/)
+ * http://cssreset.com
+ * Copyright 2012 Yahoo! Inc. All rights reserved.
+ * http://yuilibrary.com/license/
+ */
+/*
+    TODO will need to remove settings on HTML since we can't namespace it.
+    TODO with the prefix, should I group by selector or property for weight savings?
+*/
+html {
+  color: #000;
+  background: #FFF;
+}
+
+/*
+  TODO remove settings on BODY since we can't namespace it.
+*/
+/*
+  TODO test putting a class on HEAD.
+      - Fails on FF.
+*/
+body,
+div,
+dl,
+dt,
+dd,
+ul,
+ol,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+code,
+form,
+fieldset,
+legend,
+input,
+textarea,
+p,
+blockquote,
+th,
+td {
+  margin: 0;
+  padding: 0;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+fieldset,
+img {
+  border: 0;
+}
+
+/*
+  TODO think about hanlding inheritence differently, maybe letting IE6 fail a bit...
+*/
+address,
+caption,
+cite,
+code,
+dfn,
+em,
+strong,
+th,
+var {
+  font-style: normal;
+  font-weight: normal;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+caption,
+th {
+  text-align: left;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 100%;
+  font-weight: normal;
+}
+
+q:before,
+q:after {
+  content: "";
+}
+
+abbr,
+acronym {
+  border: 0;
+  font-variant: normal;
+}
+
+/* to preserve line-height and selector appearance */
+sup {
+  vertical-align: text-top;
+}
+
+sub {
+  vertical-align: text-bottom;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*to enable resizing for IE*/
+input,
+textarea,
+select {
+  *font-size: 100%;
+}
+
+/*because legend doesn't inherit in IE */
+legend {
+  color: #000;
+}
+
+/* YUI CSS Detection Stamp */
+#yui3-css-stamp.cssreset {
+  display: none;
+}
+
+.top-page {
+  display: flex;
+  height: calc(100vh - 100px);
+}
+
+.side-bar {
+  background-color: rgb(113, 135, 143);
+  width: 200px;
+  border: 1px solid rgb(113, 135, 143);
+}
+
+.main-page {
+  background-color: rgb(221, 233, 238);
+  width: calc(100vw - 200px);
+}
+
+.header-all {
+  height: 100px;
+  background-color: rgb(43, 7, 90);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-bar {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  background-color: white;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+}
+
+.title {
+  font-size: 40px;
+  color: rgb(247, 233, 158);
+}
+
+.user-info {
+  height: 80px;
+  background-color: white;
+  margin: auto 5px;
+  padding: 0px 5px;
+  font-size: 12px;
+  display: flex;
+  flex-flow: column;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.app-alert {
+  text-align: center;
+  height: 30px;
+  padding-top: 20px;
+}
+
+.side-menu-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  height: 50px;
+  background-color: burlywood;
+  border-top: 3px solid brown;
+  border-bottom: 3px solid brown;
+}
+
+.side-menu {
+  height: 50px;
+  border: 1px solid black;
+  margin: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 5px;
+}
+
+a {
+  text-decoration: none;
+  color: blue;
+}
+
+.space-menu {
+  height: calc(100vh - 500px);
+  border: 1px solid black;
+  margin: 3px;
+  text-align: center;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.space-menu-index {
+  height: calc(100vh - 560px);
+  overflow: scroll;
+}
+
+.space-menu-content {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px dotted black;
+  background-color: white;
+}
+
+.side-space-name {
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+  margin: 5px 10px;
+  background-color: rgb(161, 134, 103);
+  font-size: 15px;
+}
+
+.show-header {
+  display: flex;
+}
+
+.main-page {
+  display: flex;
+  flex-flow: column;
+}
+
+.show-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.show-title {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  width: calc(100vw - 350px);
+  font-size: 40px;
+  padding-left: 10px;
+}
+
+.show-edit {
+  display: flex;
+  flex-flow: column;
+  justify-content: space-around;
+  text-align: center;
+  border: 1px solid black;
+  margin: 10px 15px;
+  height: 80px;
+  width: 150px;
+}
+
+.show-main {
+  display: flex;
+  flex-flow: column;
+  justify-content: space-between;
+}
+
+.tasks {
+  background-color: white;
+  height: calc(100vh - 255px);
+  margin: 0px 15px 0px 5px;
+  border-radius: 5px;
+  overflow: scroll;
+}
+
+.task {
+  background-color: blanchedalmond;
+  display: flex;
+  align-items: center;
+  border: 1px solid black;
+  padding: 5px 10px;
+  margin: 10px 40px 5px 15px;
+}
+
+.task-status {
+  margin-right: 5px;
+}
+
+.task-content {
+  border: 1px solid black;
+  background-color: white;
+  height: 30px;
+  width: calc(100vw - 550px);
+  margin-right: 20px;
+  padding-left: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.form {
+  margin: 10px 5px 5px 5px;
+  display: flex;
+  align-items: center;
+}
+
+.from-task-content {
+  height: 30px;
+  width: calc(100vw - 700px);
+}
+
+.form-task-deadline {
+  margin: 0 5px;
+  width: 100px;
+}
+
+/*# sourceMappingURL=application.css.map */

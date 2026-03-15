@@ -3,7 +3,7 @@
   <div class="show-title"><%= "「#{@space.name}」のタスク一覧" %></div>
   <div class="show-edit">
     <%= link_to "スペース名の変更", edit_space_path(@space), method: :get, class: "room-edit" %>
-  <%= link_to "スペースの削除", space_path(@space), method: :delete, data: { confirm: 'ルームを削除すると、ルーム内のタスクも同時に削除されます' }, class:"room-destroy" %>
+  <%= link_to "スペースの削除", space_path(@space), data: { turbo_method: :delete, turbo_confirm: 'ルームを削除すると、ルーム内のタスクも同時に削除されます' }, class:"room-destroy" %>
   </div>
 </div>
 <div class="show-main">

@@ -13,7 +13,7 @@ class SpacesController < ApplicationController
     if @space.save
       redirect_to new_space_path
     else
-      render :new
+      render :new, status: :unprocessable_entity
     end
   end
 
@@ -24,7 +24,7 @@ class SpacesController < ApplicationController
     if @space.update(space_params)
       redirect_to space_tasks_path(@space)
     else
-      render :edit
+      render :edit, status: :unprocessable_entity
     end
   end
 

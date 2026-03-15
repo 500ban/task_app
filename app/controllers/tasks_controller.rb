@@ -12,7 +12,7 @@ class TasksController < ApplicationController
       redirect_to space_tasks_path(@space)
     else
       @tasks = @space.tasks.includes(:user)
-      render :index
+      render :index, status: :unprocessable_entity
     end
   end
   
